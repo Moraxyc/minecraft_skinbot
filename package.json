@@ -16,12 +16,12 @@
   },
   "devDependencies": {
     "@tgcloud/cli": "0.2.0",
-    "acorn": "8.19.0",
+    "acorn": "8.19.2",
     "ajv": "8.20.0",
     "esbuild": "0.28.2",
     "fast-png": "8.0.0",
-    "fflate": "0.8.3",
-    "iobuffer": "6.0.1",
+    "fflate": "0.8.4",
+    "iobuffer": "6.0.2",
     "jsonc-parser": "3.3.1",
     "pako": "2.2.0",
     "pngjs": "7.0.0"

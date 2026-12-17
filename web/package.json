@@ -20,13 +20,13 @@
     "skinview3d": "3.4.2"
   },
   "devDependencies": {
-    "@types/node": "24.19.4",
+    "@types/node": "24.19.5",
     "@types/pngjs": "6.0.5",
     "jsdom": "30.1.3",
-    "oxlint": "1.96.0",
+    "oxlint": "1.98.0",
     "pngjs": "7.0.0",
-    "typescript": "7.0.2",
-    "vite": "8.4.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.4",
     "vitest": "5.1.2"
   }
 }
