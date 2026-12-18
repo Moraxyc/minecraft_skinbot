@@ -15,7 +15,7 @@
     "push": "rm -r web/dist && npm run build:web && tgcloud migrate && tgcloud push"
   },
   "devDependencies": {
-    "@tgcloud/cli": "0.2.0",
+    "@tgcloud/cli": "0.3.0",
     "acorn": "8.19.2",
     "ajv": "8.20.0",
     "esbuild": "0.28.2",
